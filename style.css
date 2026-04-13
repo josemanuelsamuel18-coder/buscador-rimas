@@ -1,0 +1,205 @@
+:root{
+    --bg: #0f172a;      /* fundo geral */
+    --text: #e2e8f0;    /* cor do texto */
+    --card: #1e293b;    /* fundo dos cards / listas */
+    --primary: #3b82f6; /* cor principal (botões, destaques) */
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    text-align: center;
+    padding: 40px;
+    margin: 0;
+}
+
+/* Título */
+h1{
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Input e botão */
+input{
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    width: 220px;
+}
+
+button{
+    padding: 12px 20px;
+    font-size: 16px;
+    margin-left: 10px;
+    border-radius: 8px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover{
+    background: #2563eb;
+}
+
+/* Container principal */
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+/* Colunas */
+.coluna{
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Títulos das colunas */
+.coluna h2{
+    margin-bottom: 15px;
+}
+
+/* Lista */
+ul{
+    list-style: none;
+    padding: 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* Itens */
+li{
+    padding: 6px;
+    border-bottom: 1px solid #334155;
+}
+
+.nota{
+    background: #1e293b;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 600px;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.nota h2{
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.nota p{
+    margin-bottom: 10px;
+    line-height: 1.5;
+    color: #cbd5f5;
+}
+
+button{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Topbar */
+.topbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #1e293b;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 1000;
+}
+
+#menuBtn{
+    font-size: 20px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.titulo-app{
+    font-size: 18px;
+}
+
+/* Espaço pra não ficar escondido atrás da barra */
+body{
+    padding-top: 70px;
+}
+
+/* Menu lateral */
+.menu{
+    position: fixed;
+    top: 0;
+    left: -290px; /* empurra mais pra fora */
+    width: 250px;
+    height: 100%;
+    background: #0f172a;
+    padding: 20px;
+    transition: 0.3s;
+    z-index: 1001;
+}
+
+.menu h2{
+    margin-bottom: 20px;
+}
+
+.menu ul{
+    list-style: none;
+    padding: 0;
+}
+
+.menu li{
+    padding: 10px 0;
+    border-bottom: 1px solid #334155;
+    cursor: pointer;
+}
+
+/* Overlay escuro */
+#overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    z-index: 1000;
+}
+
+.tela{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: #0f172a;
+    color: white;
+
+    display: none;
+    padding: 40px;
+    z-index: 2000;
+}
+
+.tela button{
+    margin-top: 10px;
+}
+
+body{
+    overflow-x: hidden;
+}

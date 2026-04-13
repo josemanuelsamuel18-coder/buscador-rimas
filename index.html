@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#3b82f6">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buscador de Palavras</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<!-- TELAS DO APP -->
+
+<div id="telaCreditos" class="tela">
+    <h2>📌 Créditos</h2>
+    <p>Aplicativo criado por José.</p>
+    <button onclick="fecharTela()">Voltar</button>
+</div>
+
+<div id="telaDicas" class="tela">
+    <h2>💡 Dicas</h2>
+    <p>Use palavras simples para melhores resultados.</p>
+    <p>Corrija palavras com ✏️ se necessário.</p>
+    <button onclick="fecharTela()">Voltar</button>
+</div>
+
+<div id="telaEstilos" class="tela">
+    <h2>🎨 Estilos</h2>
+
+      <button onclick="mudarTema('azul')">Azul</button>
+      <button onclick="mudarTema('dourado')">Preto & Dourado</button>
+      <button onclick="mudarTema('claro')">Claro</button>
+      <button onclick="mudarTema('escuro')">Escuro</button>
+      <button onclick="mudarTema('roxo')">Roxo Neon</button>
+
+    <br><br>
+    <button onclick="fecharTela()">Voltar</button>
+</div>
+
+<div id="telaConfig" class="tela">
+    <h2>⚙️ Configurações</h2>
+
+    <p>Tamanho da letra:</p>
+    <button onclick="mudarFonte(14)">Pequeno</button>
+    <button onclick="mudarFonte(16)">Normal</button>
+    <button onclick="mudarFonte(20)">Grande</button>
+
+    <br><br>
+    <button onclick="fecharTela()">Voltar</button>
+</div>
+
+<body>
+
+<div class="topbar">
+    <button id="menuBtn">☰</button>
+    <span class="titulo-app">Buscador de Rimas</span>
+</div>
+
+<div id="overlay"></div>
+
+<div id="menuLateral" class="menu">
+    <h2>Menu</h2>
+
+    <ul>
+        <li onclick="abrirTela('telaCreditos')">📌 Créditos</li>
+        <li onclick="abrirTela('telaDicas')">💡 Dicas</li>
+        <li onclick="abrirTela('telaEstilos')">🎨 Estilos</li>
+        <li onclick="abrirTela('telaConfig')">⚙️ Configurações</li>
+    </ul>
+</div>
+
+<input type="text" id="palavra" placeholder="Digite uma palavra">
+<button id="btnBuscar">Buscar</button>
+
+<div class="nota">
+    <h2>ℹ️ Sobre o aplicativo</h2>
+
+    <p>
+        Este aplicativo permite encontrar palavras que rimam e palavras semelhantes,
+        funcionando totalmente offline.
+    </p>
+
+    <p>
+        ⚠️ Algumas palavras no dicionário não possuem acentuação nem cedilha.
+        Por exemplo, <b>"ação"</b> pode aparecer como <b>"accao"</b> ou <b>"acao"</b>.
+    </p>
+
+    <p>
+        Você pode corrigir essas palavras manualmente usando o botão de edição (✏️).
+    </p>
+</div>
+
+<div class="container">
+
+<div class="coluna">
+<h2>Rimas</h2>
+<ul id="rimas"></ul>
+</div>
+
+<div class="coluna">
+<h2>Palavras parecidas</h2>
+<ul id="parecidas"></ul>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
